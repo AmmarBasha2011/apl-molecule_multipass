@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة molecule_multipass للغة APL
 
 مكتبة molecule_multipass للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `molecule_multipass`.
